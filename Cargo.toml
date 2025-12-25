@@ -1,0 +1,10 @@
+[package]
+name = "solana-balance-watcher"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+solana-client = "1.18"
+# Standard types like Pubkey
+solana-sdk = "1.18"
+anyhow = "1.0"
